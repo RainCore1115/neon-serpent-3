@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Serpent</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #04050d;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  canvas {
+    display: block;
+    background: #04050d;
+    box-shadow: 0 0 60px rgba(55, 230, 255, 0.18), 0 0 120px rgba(255, 47, 179, 0.10);
+    border-radius: 6px;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="840" height="706" aria-label="Neon Serpent arcade game"></canvas>
+<p id="status" class="visually-hidden" role="status" aria-live="polite">Neon Serpent. Title screen. Press Enter to play.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
